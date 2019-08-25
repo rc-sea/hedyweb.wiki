@@ -9,31 +9,33 @@ Coordinating treatment and care across all these dynamic conditions is a challen
 
 ## Use cases
 
-1. Seizure notification and activation of post-seizure protocol
+* Seizure notification and activation of post-seizure protocol
 
-1. Requesting medication list
+* Requesting medication list
 
-1. Requesting calendar
+* Requesting calendar
 
-1. Identifying current caretaker
+* Identifying current caretaker
 
-1. Sending care or status update
+* Sending care or status update
 
-1. Requesting status and event log
+* Requesting status and event log
 
-1. Adding calendar item
+* Adding calendar item
 
-1. Updating medication list
+* Updating medication list
 
-1. 
+ 
 
 ## Roles
 
-1. Care administrator
+* Care administrator
 
-1. Caretaker
+* Caretaker
 
-1. Parent / guardian
+* Parent / guardian
+
+* Nurse / doctor / ER
 
 ## Constraints and considerations
 
