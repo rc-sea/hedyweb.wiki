@@ -4,10 +4,6 @@ The Embrace connects to Hedy's iPhone to transmit data. If the Embrace detects a
 
 ## Maintaining the Embrace Watch
 Hedy's Embrace watch and iPhone need to be charged every day. To charge the Embrace, connect it to its charging adapter. Make sure the ❤️ icon on the Embrace lines up with the ❤️ on the adapter as shown in the image below
-![Embrace watch attached to adapter](https://res.cloudinary.com/hedyweb/image/upload/v1572098493/emb2_charging_dock_poppbn.png)
+![Embrace watch attached to adapter](https://res.cloudinary.com/hedyweb/image/upload/v1572098521/emb2_green_ring-edit_tupmol.jpg) 
 
-
-
- 
-
-## Communication protocol
+## Setting up to receive alerts
