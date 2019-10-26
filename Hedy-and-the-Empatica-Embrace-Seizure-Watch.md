@@ -2,7 +2,11 @@ Hedy wears a bracelet that monitors her for seizure activity. It's called the [E
 
 ![Hedy watch](https://static-content2.empatica.com/fE997/img/embrace/embrace-front-sky-blue.png)
 
-The Embrace connects to Hedy's iPhone to transmit data. If the Embrace detects a seizure it will send an alert to Hedy's Phone, and Hedy's emergency contacts stored with the service will be notified via text.
+Hedy should wear the Embrace as much as possible, including while sleeping. It takes an hour to fully charge, so we need to make sure the charging happens consistently every day.
+
+The Embrace connects to Hedy's iPhone to transmit data via . If the Embrace detects a seizure it will send an alert to Hedy's Phone, and Hedy's emergency contacts stored with the service will be notified via text.
+
+The best way to ensure the alert system works is to make sure the iPhone accompanies Hedy throughout the day. We recommend placing it in her backpack.
 
 ## Maintaining the Embrace Watch
 Hedy's Embrace watch and iPhone need to be charged every day. To charge the Embrace, connect it to its charging adapter. Make sure the ❤️ icon on the Embrace lines up with the ❤️ on the adapter as shown in the image below
