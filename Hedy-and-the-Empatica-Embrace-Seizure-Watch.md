@@ -12,4 +12,4 @@ Hedy's Embrace watch and iPhone need to be charged every day. To charge the Embr
 The iPhone also needs to be charged daily and connected to the Internet via wifi or the cellular network to transmit data and alerts.
 
 ## Setting up to receive alerts
-
+The subscription plan we've enabled comes with notifications to 3 caregivers. We are working on a solution that will allow staff to sign in for alerts during their shift, and as well to enable Alpha to support multiple direct alerts as needed.  
