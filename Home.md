@@ -4,13 +4,13 @@ The Hedyweb Messaging System (HMS) is a collection of messaging capabilities and
 
 ## Medical Necessity
 
-Hedy suffers from a rare genetic disorder called [Phelan-McDermid Syndrome](https://www.pmsf.org/about_pms/). She cannot speak, and as such is unable to convey her condition; we are totally reliant on visual identification to determine her situation.
+Hedy suffers from a rare genetic disorder called [Phelan-McDermid Syndrome](https://www.pmsf.org/about_pms/). She cannot speak, and is unable to convey her condition; we are totally reliant on visual identification to determine her situation.
 
 It is not uncommon for sufferers of Phelan-McDermid to start to experience seizures when they enter adolescence, and that has been true for Hedy as well.
 
-The seizures themselves are devastating enough, but just as often the [post-seizure (postictal) period](https://en.wikipedia.org/wiki/Postictal_state) can also be very challenging for seizure victims. In Hedy's case, the postictal period can last days. Seizure medicines are very powerful and can create their own problems (such as toxicity, nausea, agitation, and hallucinations), and after tonic-clonic seizures medication levels vary and spike and can interact in ways that make her condition (or their effectiveness) worse rather than better. In addition, the medical protocol can change, and awareness of her sleep and agitation levels is critical in making PRN decisions around medication response.
+The seizures themselves are difficult enough, but just as often the [post-seizure (postictal) period](https://en.wikipedia.org/wiki/Postictal_state) presents its own challenges. In Hedy's case, the postictal period can last days. Seizure medicines are very powerful and can create their own problems ( toxicity, nausea, agitation, hallucinations, etc.) and after tonic-clonic seizures medication levels vary, spike, and can interact in ways that make her condition (or their effectiveness) worse rather than better. In addition, the medical protocol can change, and awareness of her sleep and agitation levels is critical in making PRN decisions around medication response.
 
-Technology and messaging capabilities can potentially help with monitoring utilities like the [Embrace Empatica](https://www.empatica.com/) watch [Hedy wears](https://github.com/rc-colabear/hedyweb/wiki/Hedy-and-the-Empatica-Embrace-Seizure-Watch) but also potentially in collaboration with the [MirrorHR Fight the Stroke](https://en.fightthestroke.org) initiative that won the 2019 Microsoft Hackathon. Our goal is to integrate the monitoring and alert capabilities of these tools to help caregivers and medical staff get the best data possible to diagnose and treat her condition, but also help others with similar needs.
+Technology and messaging capabilities can potentially help. [Hedy wears](https://github.com/rc-colabear/hedyweb/wiki/Hedy-and-the-Empatica-Embrace-Seizure-Watch) the [Embrace Empatica watch](https://www.empatica.com/), which has monitoring and alert capabilities, however access to raw data is limited. We also hope to collaborate with the [MirrorHR Fight the Stroke](https://en.fightthestroke.org) initiative that won the 2019 Microsoft Hackathon to integrate the monitoring and alert capabilities of these tools to help caregivers and medical staff get the best data possible to diagnose and treat Hedy's condition.
 
 ## Daily Benefits
 
@@ -18,4 +18,4 @@ Outside of her medical fragility, simple day-to-day oversight of Hedy presents c
 
 ## Summary
 
-Given all these parameters, we intend for HMS to afford better communication and coordination around her daily management and care, with the hope that what we build here is useful to others with similar messaging and oversight neets. Please join us.
+Given all these parameters, we intend for HMS to afford better communication and coordination around her daily management and care, with the hope that what we build here is useful to others with similar messaging and oversight needs. Please join us.
